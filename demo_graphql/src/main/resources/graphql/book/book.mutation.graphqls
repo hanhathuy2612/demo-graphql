@@ -1,0 +1,10 @@
+extend type Mutation {
+    createBook(input: CreateBookInput!): Book!
+}
+
+input CreateBookInput {
+  name: String!
+  pageCount: Int!
+  authorId: ID
+  publishedAt: DateTime!
+}

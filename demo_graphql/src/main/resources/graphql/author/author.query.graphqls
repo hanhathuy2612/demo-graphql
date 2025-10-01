@@ -1,0 +1,4 @@
+extend type Query {
+    authorById(id: ID): Author
+    allAuthors: [Author]
+}

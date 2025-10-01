@@ -1,0 +1,8 @@
+type Book {
+    id: ID
+    name: String
+    pageCount: Int
+    publishedAt: DateTime!
+    author: Author
+}
+

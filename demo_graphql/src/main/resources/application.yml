@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: demo_graphql
+  graphql:
+    graphiql:
+      enabled: true
+  datasource:
+    url: jdbc:mysql://localhost:3306/demo_graphql
+    username: root
+    password: FormosVN@123
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 30
+      minimum-idle: 10
+      max-lifetime: 1500000
+      idle-timeout: 30000
+      connection-timeout: 10000
+      validation-timeout: 5000
+      pool-name: demo_graphql-pool
+      driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    show-sql: true
+    properties:
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.CamelCaseToUnderscoresNamingStrategy
+        implicit-strategy: org.hibernate.boot.model.naming.ImplicitNamingStrategyLegacyJpaImpl
+    hibernate:
+      ddl-auto: update

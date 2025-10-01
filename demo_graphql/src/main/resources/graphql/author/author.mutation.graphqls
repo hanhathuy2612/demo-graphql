@@ -1,0 +1,8 @@
+extend type Mutation {
+  createAuthor(input: CreateAuthorInput!): Author!
+}
+
+input CreateAuthorInput {
+  firstName: String!
+  lastName: String!
+}
